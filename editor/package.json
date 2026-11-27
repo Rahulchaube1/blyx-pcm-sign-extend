@@ -1,0 +1,28 @@
+{
+  "name": "blyx-pcm-sign-extend",
+  "displayName": "Pcm Sign Extend for Blyx",
+  "publisher": "RahulChaube",
+  "version": "0.1.1",
+  "description": "Interpret an unsigned 16-bit PCM word as a signed sample. Values outside the word range return minus 32769.",
+  "license": "MIT",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "Snippets"
+  ],
+  "icon": "icon.png",
+  "homepage": "https://nest.blyx-lang.space/packages/pcm_sign_extend.html",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Rahulchaube1/blyx-pcm-sign-extend.git"
+  },
+  "contributes": {
+    "snippets": [
+      {
+        "language": "blyx",
+        "path": "./snippets.json"
+      }
+    ]
+  }
+}
