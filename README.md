@@ -6,6 +6,9 @@ Interpret an unsigned 16-bit PCM word as a signed sample. Values outside the wor
 
 Audio and image processing · library · 0.1.1
 
+<!-- blyx-repository-traffic -->
+[![GitHub views, clones, stars and forks for blyx-pcm-sign-extend](https://raw.githubusercontent.com/Rahulchaube1/blyxxxx/refs/heads/codex/github-traffic/cards/blyx-pcm-sign-extend.svg)](https://github.com/Rahulchaube1/blyxxxx/blob/codex/github-traffic/README.md#blyx-pcm-sign-extend)
+
 ## Function
 
 ```blyx
